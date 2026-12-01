@@ -1,26 +1,158 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>TiendaDigital</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Digital - Tienda de Tecnología</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Íconos de FontAwesome para categorías y contacto -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fuente moderna y amigable -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-	<body>
-		
-		<h2>RandomDigital</h2>
+<body>
 
-		<div class="Catalogo-Articulos">
-			<div class="cuadro">Cuadro 1</div>
-			<div class="cuadro">Cuadro 2</div>
-			<div class="cuadro">Cuadro 3</div>	
-			<div class="cuadro">Cuadro 1</div>
-			<div class="cuadro">Cuadro 2</div>
-			<div class="cuadro">Cuadro 3</div>	
-			<div class="cuadro">Cuadro 1</div>
-			<div class="cuadro">Cuadro 2</div>
-			<div class="cuadro">Cuadro 3</div>	
-		</div>
+    <!-- Barra Superior de Contacto -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="top-info">
+                <span class="phone-badge"><i class="fas fa-phone-alt"></i> 271 134 2067</span>
+                <a href="#"><i class="fas fa-store"></i> Sucursales</a>
+                <a href="#"><i class="fas fa-shield-alt"></i> Garantía</a>
+                <a href="#"><i class="fas fa-question-circle"></i> Ayuda</a>
+            </div>
+        </div>
+    </div>
 
-	</body>
-</html>
+    <!-- Cabecera Principal (Sin Buscador, directo a marca y acciones) -->
+    <header class="main-header">
+        <div class="container header-content">
+            <!-- Logo estilo imagen 1 -->
+            <a href="#" class="logo-box">
+                Random Digital
+            </a>
+
+            <!-- Navegación rápida en el espacio donde iría el buscador -->
+            <nav class="quick-nav">
+                <a href="#" class="nav-pill active">Inicio</a>
+                <a href="#" class="nav-pill">Ofertas Tech</a>
+                <a href="#" class="nav-pill">Arma tu PC</a>
+                <a href="#" class="nav-pill">Marcas</a>
+                <a href="#" class="nav-pill">Nuevos</a>
+            </nav>
+
+            <!-- Botones de Usuario -->
+            <div class="user-actions">
+                <a href="#" class="action-btn">
+                    <i class="far fa-user"></i>
+                    <span>Cuenta</span>
+                </a>
+                <a href="#" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Carrito</span>
+                    <span class="badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor Principal (Estilo e-commerce tecnológico imagen 2 + tarjetas imagen 1) -->
+    <main class="container main-layout">
+        
+        <!-- Barra Lateral de Categorías -->
+        <aside class="sidebar-categories">
+            <div class="sidebar-header">
+                <i class="fas fa-bars"></i>
+                <span>CATEGORÍAS</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <ul class="category-list">
+                <li><a href="#"><i class="fas fa-plug"></i> Adaptadores y Cables</a></li>
+                <li><a href="#"><i class="fas fa-hdd"></i> Almacenamiento</a></li>
+                <li><a href="#"><i class="fas fa-headphones"></i> Bocinas y Audio</a></li>
+                <li><a href="#"><i class="fas fa-laptop"></i> Cómputo y Móvil</a></li>
+                <li><a href="#"><i class="fas fa-microchip"></i> Componentes PC</a></li>
+                <li><a href="#"><i class="fas fa-bolt"></i> Energía y No-Breaks</a></li>
+                <li><a href="#"><i class="fas fa-print"></i> Impresión</a></li>
+                <li><a href="#"><i class="fas fa-desktop"></i> Monitores y Video</a></li>
+                <li><a href="#"><i class="fas fa-keyboard"></i> Mouses y Teclados</a></li>
+                <li><a href="#"><i class="fas fa-wifi"></i> Redes y Telefonía</a></li>
+                <li><a href="#"><i class="fas fa-video"></i> Seguridad y Vigilancia</a></li>
+            </ul>
+        </aside>
+
+        <!-- Área de Contenido Principal -->
+        <section class="content-area">
+            
+            <!-- Banner Destacado de Tecnología -->
+            <div class="hero-banner">
+                <div class="hero-text">
+                    <span class="tag">NUEVA GENERACIÓN</span>
+                    <h1>MEMORIAS RAM DDR5 & COMPONENTES</h1>
+                    <p>Potencia tu equipo con los mejores precios en hardware y periféricos.</p>
+                    <a href="#categorias-grid" class="btn-primary">Explorar Categorías</a>
+                </div>
+                <div class="hero-graphic">
+                    <i class="fas fa-memory"></i>
+                </div>
+            </div>
+
+            <!-- Título de sección -->
+            <div class="section-title" id="categorias-grid">
+                <h2>Explora por Categoría</h2>
+                <p>Selecciona un departamento para ver los productos disponibles</p>
+            </div>
+
+            <!-- Cuadrícula de Categorías (Inspirada en los 8 cuadros redondeados de la imagen 1) -->
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Procesadores y Tarjetas Madre</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-memory"></i></div>
+                    <h3>Memorias RAM</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Tarjetas de Video</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-hdd"></i></div>
+                    <h3>Almacenamiento SSD / HDD</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-desktop"></i></div>
+                    <h3>Monitores Gamer y Oficina</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-keyboard"></i></div>
+                    <h3>Teclados y Mouses</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-laptop"></i></div>
+                    <h3>Laptops y Equipos Armados</h3>
+                </a>
+
+                <a href="#" class="category-card">
+                    <div class="card-icon"><i class="fas fa-wifi"></i></div>
+                    <h3>Redes y Conectividad</h3>
+                </a>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>as
